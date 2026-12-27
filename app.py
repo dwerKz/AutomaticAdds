@@ -5,10 +5,9 @@ import html
 
 from dotenv import load_dotenv
 
-load_dotenv()  # before the rest, so every module sees the variables of .env
+load_dotenv()  # before the rest so every module sees the variables of .env
 
 import streamlit as st  # noqa: E402
-
 from video_ads.config import SETTINGS  # noqa: E402
 from video_ads.generation import jobs  # noqa: E402
 from video_ads.storage.approvals import ApprovalStore  # noqa: E402

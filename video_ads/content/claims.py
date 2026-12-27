@@ -3,7 +3,6 @@ from __future__ import annotations
 
 import re
 
-
 # `(?<!\w)100\s*%` also matches at the end of a sentence (a `\b` after '%' would not).
 HIGH_RISK_PATTERNS = (
     r"(?<!\w)100\s*%",
