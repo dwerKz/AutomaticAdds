@@ -31,7 +31,7 @@ def build_export() -> tuple[bytes, str, dict]:
     package = ss.package
     approval = ApprovalStore(scope=campaign.id)
     if not all(approval.is_approved(a.id, approval_fingerprint(ss, campaign.id, a.id)) for a in campaign.ads):
-        raise ValueError("All ads must be approved in their final form before export.")
+        raise ValueError("Toate reclamele trebuie să fie aprobate în forma lor finală înainte de export.")
     claims = package_claims_qa(package, ss.product or {})
     if not claims["pass"]:
         raise ValueError("Export blocked by claims QA: " + "; ".join(claims["issues"]))

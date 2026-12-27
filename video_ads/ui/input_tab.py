@@ -73,7 +73,7 @@ def _read_product(url: str, name: str, description: str) -> dict:
         product = product_page.fetch_product(url)
     except Exception as e:
         if not name:
-            raise ValueError(f"Could not read the page ({e}). Enter the product name (and ideally its description).") from None
+            raise ValueError(f"Nu s-a putut citi pagina ({e}). Introdu numele produsului (și ideal descrierea acestuia).") from None
         product = {"url": url, "title": "", "description": ""}
         st.warning(f"Could not read the page; using the information you entered. {e}")
     product["title"] = name or product.get("title", "")
