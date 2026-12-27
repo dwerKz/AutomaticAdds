@@ -1,0 +1,12 @@
+# Versions the test suite was run with. Upgrade on purpose, then run `pytest`.
+streamlit==1.69.0
+requests==2.34.2
+pillow==13.0.0
+python-dotenv==1.2.4
+beautifulsoup4==4.15.0
+openai==3.74.1
+pydantic-settings==2.16.4
+pandas==3.1.2
+imageio-ffmpeg==0.8.2
+# Required for the visual QA of generated videos (frame sampling); without it every video is rejected.
+opencv-python-headless==5.1.0.95

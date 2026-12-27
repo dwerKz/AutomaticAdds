@@ -1,0 +1,13 @@
+.env
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+__pycache__/
+*.pyc
+.pytest_cache/
+/data/
+/generated_assets/
+audit.log
+/exports/
+/media/

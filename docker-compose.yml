@@ -1,0 +1,11 @@
+services:
+  pipeline-video-ads:
+    build: .
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    restart: unless-stopped
+    volumes:
+      # database, generated assets and audit log (defaults point to /app/data/...)
+      - ./data:/app/data

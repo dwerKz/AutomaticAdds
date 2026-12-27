@@ -1,0 +1,21 @@
+# Secrets and local state must never be baked into the image (COPY . . would include .env)
+.env
+.env.*
+!.env.example
+data/
+*.db
+*.db-wal
+*.db-shm
+generated_assets/
+audit.log
+exports/
+media/
+.git
+.gitignore
+**/__pycache__/
+**/*.pyc
+.pytest_cache/
+tests/
+docs/
+*.zip
+.github/
