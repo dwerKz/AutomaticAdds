@@ -220,8 +220,9 @@ def test_progress_reports_every_item_and_its_end(clips):
                    progress=lambda item, state: events.append((item, state)))
     final = dict(events)
     assert set(final) == {"TTS_01", "HOOK_01", "BODY_01", "BODY_02"}
-    assert sorted(s.split(":")[0] for s in final.values()) == ["esuat", "Completed", "Completed", "Completed"]
-
+    assert sorted(s.split(":")[0] for s in final.values()) == sorted(
+        ["esuat", "Completed", "Completed", "Completed"]
+    )
 
 def test_a_job_keeps_running_and_its_result_is_picked_up_after_a_rerun(logged_in, tmp_path):
     from video_ads.generation import jobs
