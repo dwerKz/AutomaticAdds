@@ -53,7 +53,7 @@ def require_login() -> None:
                 elif seconds_locked(username, client):
                     st.error(f"Too many failed attempts. Please wait {seconds_locked(username, client)} seconds.")
                 else:
-                    st.error("Incorrect username or password. Set the password using ADMIN_PASSWORD in .env.")
+                    st.error("parolă greșită. Verificați numele de utilizator și parola.")
     st.stop()
 
 

@@ -51,7 +51,7 @@ def _save(name: str) -> None:
                                st.session_state.media)
     payload.update(campaign=campaign.to_dict(), media=_media_summary(st.session_state.media))
     version = save_project(st.session_state.username, name or "Proiect Nou", payload)
-    st.success(f"Version saved (v{version}).")
+    st.success(f"Versiune salvată (v{version}).")
 
 
 def render_projects_tab() -> None:
